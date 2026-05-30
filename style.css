@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+nav {
+    background: #2c3e50;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* About Section */
+#about {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#about h1 {
+    font-size: 52px;
+    letter-spacing: 4px;
+}
+
+#about h2 {
+    margin: 20px 0;
+    font-weight: normal;
+}
+
+#about button {
+    background: white;
+    color: #764ba2;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#about button:hover {
+    background: #764ba2;
+    color: white;
+}
+
+/* Projects Section */
+#projects {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+#projects h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+}
+
+#contact h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+#contact input {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 20px;
+    width: 300px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#contact button {
+    background: #764ba2;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#contact button:hover {
+    background: #667eea;
+}
